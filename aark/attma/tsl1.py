@@ -675,8 +675,8 @@ def apply(
                 "airflow_exponent": "0.65",
                 "allocation_surfaces": [
                     "flat_1_north_wall",
-                    "flat_1_hall_bedroom_wall",
-                    "flat_1_hall_living_wall",
+                    "flat_1_west_wall",
+                    "flat_1_south_east_wall",
                     "flat_1_to_flat_2_wall",
                     "flat_1_to_corridor_wall",
                 ],
@@ -687,8 +687,8 @@ def apply(
                 "airflow_exponent": "0.64",
                 "allocation_surfaces": [
                     "flat_2_south_wall",
-                    "flat_2_hall_bedroom_wall",
                     "flat_2_to_flat_1_wall",
+                    "flat_2_to_store_wall",
                 ],
                 "internal_doors": ["flat_2_hall_bedroom_door"],
                 "ambient_doors": ["flat_2_store_door"],
